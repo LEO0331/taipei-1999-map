@@ -2,7 +2,7 @@
 
 [繁體中文說明](README-zh.md)
 
-A mobile-first bilingual Vite, React, and TypeScript application for exploring Taipei City Government 1999 dispatched service requests, streetlight repairs, public-works construction audits, and construction stop/resume work records.
+A mobile-first bilingual Vite, React, and TypeScript application for exploring Taipei City Government 1999 dispatched service requests, streetlight repairs, public-works construction audits, construction stop/resume work records, selected public-works statistics, and petition-category aggregates.
 
 The application presents historical public-service records by time, district, service type, and privacy-preserving location. Counts represent recorded rows; they do not represent severity, confirmed hazards, current conditions, or real-time status.
 
@@ -16,6 +16,10 @@ The application presents historical public-service records by time, district, se
 - Taipei public-works construction audit records — [Taipei Open Data](https://data.taipei/dataset/detail?id=a8104214-5416-48d3-8006-c22c18a90283)
 - Taipei construction stop/resume work public information — [Taipei Open Data](https://data.taipei/dataset/detail?id=49802349-ad4e-4551-be78-668e247f4d16)
   - Local sample: `11005-11504.csv`
+- Selected public-works statistics — [Taipei Open Data](https://data.taipei/dataset/detail?id=b60ae44f-2c0e-4b9f-b76c-914db5213c78)
+  - Annual road maintenance (`a05`), quarterly excavation applications (`a11`), monthly streetlight inventory (`d01`). Sidewalk/amenity, water, safety and unrelated tables are excluded.
+- Petition category records — [Taipei Open Data](https://data.taipei/dataset/detail?id=cb423c17-88eb-4231-a725-f1b93247d1bf)
+  - Six contiguous official publication cohorts; only month/category/subcategory/agency counts and missing recorded closure-date counts are published.
 
 Raw CSV files remain local under `data/raw/` and are used by the conversion scripts.
 
@@ -58,6 +62,18 @@ For the project startup harness:
 Start the development server with `npm run dev`. The current project requires Node 22 or a supported Node 20 patch release for Vite development-server work.
 
 ## Data commands
+
+Refresh all existing modules from validated official original files, then regenerate their public assets:
+
+```bash
+npm run data:refresh:existing
+```
+
+Optional module arguments are `open1999`, `streetlight`, `constructionAudits`, and `stopResume`. Downloads are validated against catalogue byte sizes and required CSV columns; source hashes and publication/retrieval timestamps are retained. New originals remain in ignored `refresh-staged/` directories. Current authoritative streetlight, audit and stop/resume releases replace older copies rather than being combined with stale uploaded files. The 1999 explorer retains older history outside refreshed months. Civic uses the latest six verified complete original monthly publications.
+
+Refresh selected public-works statistics with `npm run data:build:public-works -- --refresh`; omit `--refresh` to rebuild from validated private staging. The lazy-loaded bilingual tab displays one source measure and unit at a time, year filters, the latest 24 observations and a paged table. Missing values remain unavailable. Inventory snapshots are never summed over time; city/district and total/component series overlap and are not combined. Official measure names remain in Chinese in both languages. Source update, retrieval and processing dates are shown separately.
+
+Refresh petition aggregates with `npm run data:build:petitions -- --refresh`; omit `--refresh` for an offline rebuild from validated private staging. The separate lazy-loaded tab filters publication month, main category, subcategory and agency consistently across cards, charts and the paged aggregate table. Publication month is the file cohort: receipt dates can fall in adjacent months, so counts do not represent all cases received that month. Missing recorded closure dates do not establish currently open cases, and agency counts do not measure performance. No case IDs, departments, exact dates or locations are published; no case-level linkage or combined counts with 1999 are created. Official category/agency labels remain in Chinese. Duplicate IDs, malformed timestamps and gapped cohorts fail validation.
 
 Convert local 1999 records:
 
@@ -151,7 +167,7 @@ Converters write generated files under `public/data/`, including sanitized 1999 
 
 Open **Civic Service Decision Support** in the existing navigation to compare verified historical periods, inspect explainable district/topic investigation tiers, limit review capacity, compare assumptions, and export an aggregate JSON briefing or CSV shortlist. The module is lazy loaded and reuses the persisted language and deployment-versioned data cache. It does not download the explorer's historical records.
 
-The 2026-10-16 audit verified the original official monthly publications for **April–September 2026**. Default comparison is April–June versus July–September. Older retained records remain visible in the coverage audit with unknown/partial status; they do not establish comparable trends. The latest catalogue publication observed was September, updated October 5. Consult the generated snapshot for actual refresh coverage.
+The December 2026 refresh verified the original official monthly publications for **May–October 2026**. Default comparison is May–July versus August–October. Older retained records remain visible in the coverage audit with unknown/partial status; they do not establish comparable trends. Consult the generated snapshot for actual refresh coverage and source publication dates.
 
 Five disjoint topics use reviewed exact dispatch-item labels. Illustrative A/B/C investigation rules default to 10 recent records, activity in 2 of 3 months, baseline 5, and growth 25%. Controls expose these assumptions and review slots; suppressed or incomplete evidence is excluded. This is recorded dispatch activity, not severity, confirmed environmental harm, rodent incidence or government assignments.
 

@@ -2,8 +2,8 @@
 
 ## Current State
 
-**Last Updated:** 2026-10-02 (Asia/Taipei)
-**Active Feature:** none - fast static dataset loading complete
+**Last Updated:** 2026-12-02 (Asia/Taipei)
+**Active Feature:** none — existing data refresh and both new statistics modules complete
 
 ## Status
 
@@ -193,3 +193,23 @@ Verification passed after pointing `TEMP` and `TMP` at the ignored workspace `.t
 Verification passed for 102 tests across 16 files, the production build, the Pages build, actionlint 1.7.12, and `git diff --check`. The production HTML, JS, CSS and built Civic snapshot matched the baseline hashes. Rebuilding from the retained data reproduced the current snapshot. An isolated official refresh downloaded and validated six complete months from May through October 2026. GitHub deployment remains to be verified on the branch owner's next run.
 
 The user treats streetlight contact numbers as public contact information. Open1999 address policy and CSP are outside this remediation scope. The changes are grouped in one commit on the existing feature branch.
+
+## 2026-12-02 — Existing official-source refresh (feat-020)
+
+Refreshed existing modules before adding new scope. Explorer now publishes the latest 150,000 rows through October 31, 2026; Civic verifies May–October originals; streetlights contain 85,402 records through 2025; construction audits contain 816 records through Q3 2026; stop/resume uses the current 1,011-row official replacement through October 2026, excluding stale uploads. Original files are ignored in refresh-staged directories; published source manifests retain hashes and distinct publication/retrieval dates.
+
+Added catalogue-based validated refresh orchestration, superseded-month precedence, authoritative replacement selection, fullwidth-quarter handling and composite-summary preservation. Baseline 102 tests/build passed. Refresh verification passed 106 tests plus production build; final reviewer fixes for contiguous months and report preservation passed 12 focused tests. Final combined Pages verification will follow the new modules. No unrelated dashboard repository changed.
+
+## 2026-12-02 — Selected public-works statistics (feat-021)
+
+Added a lazy bilingual public-works module with annual road maintenance, quarterly excavation applications and monthly streetlight inventory. Curated 4,540 observations from 166,602 validated original rows; omitted overlapping portfolio topics such as sidewalk amenities, water and safety. Measures/units and stocks remain separate; null is unavailable, never zero. Year/series filters update cards, latest 24 chart and paged table together. Official Chinese measure labels are retained in English mode. Source publication/retrieval/processing dates are shown separately. Refresh and offline reconstruction commands documented in both READMEs.
+
+Verification: nine focused pipeline/presentation tests pass, production build passes, browser confirms 177,216 lights for October 2026 and 5,367 excavation records for 2026 Q3 with 2026-year filter and language switch. Final combined startup/Pages checks follow feat-022.
+
+## 2026-12-02 — Petition categories and final delivery (feat-022)
+
+Added the separate lazy bilingual petition tab from six contiguous official publication cohorts (May–October 2026). Published 11,083 aggregate cells representing 265,350 recorded rows, including 22,225 missing recorded closure dates and 148 receiving agencies. The 3,696 rows with receipt dates outside the file month are retained in their publication cohorts and audited. IDs are private duplicate-validation inputs only; public cells contain exactly month, main category, subcategory, agency, count and missingClosureDates. New originals remain ignored. Receipt/publication periods and missing/current case status are explicitly distinguished; no joins or combined totals with 1999 are created.
+
+Month/category/subcategory/agency filters drive every card, chart and paged table. Changing main category resets its subcategory; verified publication months with no selected records appear as zero in the trend when other months match. Mobile navigation scrolls horizontally without wrapping labels vertically. Source labels remain Chinese in English mode. Both README files document online refresh and offline rebuild commands.
+
+Final verification: offline petition reconstruction succeeds; init.ps1 passes all 125 tests across 20 files plus TypeScript and production build; npm run build:pages and git diff --check pass. Browser verified the final production Pages base path, both lazy tabs, refreshed explorer/streetlight/audit/stop-resume modules, bilingual controls, mobile width and scrolling navigation. A four-filter petition selection (October / roads category / pothole subcategory / New Construction Office) gives 159 rows, 142 recorded closure dates and 17 missing dates consistently in cards/table. Production browser logs show no errors. Independent review found no blocking regressions. Public-works stock/units and petition cohort semantics remain the documented limits; official monthly coverage currently ends in October. No new raw originals are committed, no other dashboard repository changed, and no push/deployment was requested.

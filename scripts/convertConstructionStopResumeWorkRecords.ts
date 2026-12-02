@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import Papa from 'papaparse';
 import { buildStopResumeWorkRecord, buildStopResumeWorkSummary, cleanText, deduplicateStopResumeWorkRecords, STOP_RESUME_WORK_SOURCE, STOP_RESUME_WORK_SOURCE_AGENCY } from '../src/lib/stopResumeWork';
 import type { ConstructionStopResumeWorkRecord } from '../src/types/stopResumeWork';
+import { conversionFiles } from './officialData';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rawDir = path.join(root, 'data/raw/construction-stop-resume-work-records');
@@ -12,7 +13,7 @@ const publicDataDir = path.join(root, 'public/data');
 async function main(): Promise<void> {
   await mkdir(rawDir, { recursive: true });
   await mkdir(publicDataDir, { recursive: true });
-  const files = (await readdir(rawDir)).filter((file) => file.toLowerCase().endsWith('.csv')).sort();
+  const { files } = await conversionFiles(rawDir);
   const records: ConstructionStopResumeWorkRecord[] = [];
   let inputRows = 0;
   let skippedRows = 0;

@@ -1,52 +1,16 @@
 {
-  "totalRecords": 1043,
-  "minStopWorkDate": "2021-05-04",
-  "maxStopWorkDate": "2026-04-27",
-  "latestStopWorkMonth": "2026-04",
-  "uniqueProjectCount": 688,
-  "uniqueBusinessEntityCount": 461,
-  "recordsWithResumeOrReviewDate": 1017,
-  "recordsMissingResumeOrReviewDate": 26,
-  "averageDaysUntilResumeOrReview": 9.48,
+  "totalRecords": 1011,
+  "minStopWorkDate": "2021-11-01",
+  "maxStopWorkDate": "2026-10-31",
+  "latestStopWorkMonth": "2026-10",
+  "uniqueProjectCount": 675,
+  "uniqueBusinessEntityCount": 455,
+  "recordsWithResumeOrReviewDate": 982,
+  "recordsMissingResumeOrReviewDate": 29,
+  "averageDaysUntilResumeOrReview": 10.2,
   "medianDaysUntilResumeOrReview": 5,
-  "maxDaysUntilResumeOrReview": 163,
+  "maxDaysUntilResumeOrReview": 188,
   "byStopWorkMonth": [
-    {
-      "stopWorkMonthKey": "2021-05",
-      "recordCount": 9,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 6.78
-    },
-    {
-      "stopWorkMonthKey": "2021-06",
-      "recordCount": 5,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 6
-    },
-    {
-      "stopWorkMonthKey": "2021-07",
-      "recordCount": 14,
-      "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 7
-    },
-    {
-      "stopWorkMonthKey": "2021-08",
-      "recordCount": 18,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 7.78
-    },
-    {
-      "stopWorkMonthKey": "2021-09",
-      "recordCount": 17,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 7.71
-    },
-    {
-      "stopWorkMonthKey": "2021-10",
-      "recordCount": 17,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 7.41
-    },
     {
       "stopWorkMonthKey": "2021-11",
       "recordCount": 37,
@@ -350,46 +314,70 @@
     {
       "stopWorkMonthKey": "2026-01",
       "recordCount": 8,
-      "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 9.14
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 27.88
     },
     {
       "stopWorkMonthKey": "2026-02",
       "recordCount": 11,
-      "missingResumeOrReviewDateCount": 2,
-      "averageDaysUntilResumeOrReview": 9.22
+      "missingResumeOrReviewDateCount": 1,
+      "averageDaysUntilResumeOrReview": 27.1
     },
     {
       "stopWorkMonthKey": "2026-03",
       "recordCount": 11,
-      "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 8.8
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 12.64
     },
     {
       "stopWorkMonthKey": "2026-04",
       "recordCount": 9,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 5.89
+    },
+    {
+      "stopWorkMonthKey": "2026-05",
+      "recordCount": 11,
+      "missingResumeOrReviewDateCount": 2,
+      "averageDaysUntilResumeOrReview": 16
+    },
+    {
+      "stopWorkMonthKey": "2026-06",
+      "recordCount": 9,
       "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 3.63
+      "averageDaysUntilResumeOrReview": 10.25
+    },
+    {
+      "stopWorkMonthKey": "2026-07",
+      "recordCount": 8,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 16
+    },
+    {
+      "stopWorkMonthKey": "2026-08",
+      "recordCount": 11,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 13
+    },
+    {
+      "stopWorkMonthKey": "2026-09",
+      "recordCount": 3,
+      "missingResumeOrReviewDateCount": 1,
+      "averageDaysUntilResumeOrReview": 5.5
+    },
+    {
+      "stopWorkMonthKey": "2026-10",
+      "recordCount": 6,
+      "missingResumeOrReviewDateCount": 4,
+      "averageDaysUntilResumeOrReview": 10.5
     }
   ],
   "byStopWorkQuarter": [
     {
-      "stopWorkQuarter": "2021-Q2",
-      "recordCount": 14,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 6.5
-    },
-    {
-      "stopWorkQuarter": "2021-Q3",
-      "recordCount": 49,
-      "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 7.54
-    },
-    {
       "stopWorkQuarter": "2021-Q4",
-      "recordCount": 81,
+      "recordCount": 64,
       "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 5.13
+      "averageDaysUntilResumeOrReview": 4.51
     },
     {
       "stopWorkQuarter": "2022-Q1",
@@ -490,44 +478,49 @@
     {
       "stopWorkQuarter": "2026-Q1",
       "recordCount": 30,
-      "missingResumeOrReviewDateCount": 4,
-      "averageDaysUntilResumeOrReview": 9.04
+      "missingResumeOrReviewDateCount": 1,
+      "averageDaysUntilResumeOrReview": 21.83
     },
     {
       "stopWorkQuarter": "2026-Q2",
-      "recordCount": 9,
+      "recordCount": 29,
+      "missingResumeOrReviewDateCount": 3,
+      "averageDaysUntilResumeOrReview": 10.73
+    },
+    {
+      "stopWorkQuarter": "2026-Q3",
+      "recordCount": 22,
       "missingResumeOrReviewDateCount": 1,
-      "averageDaysUntilResumeOrReview": 3.63
+      "averageDaysUntilResumeOrReview": 13.43
+    },
+    {
+      "stopWorkQuarter": "2026-Q4",
+      "recordCount": 6,
+      "missingResumeOrReviewDateCount": 4,
+      "averageDaysUntilResumeOrReview": 10.5
     }
   ],
   "byBusinessEntity": [
     {
-      "businessEntityName": "華熊營造股份有限公司",
-      "recordCount": 22,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 7.9,
-      "uniqueProjectCount": 18
-    },
-    {
       "businessEntityName": "大陸工程股份有限公司",
       "recordCount": 22,
       "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 16.73,
+      "averageDaysUntilResumeOrReview": 14.09,
       "uniqueProjectCount": 12
+    },
+    {
+      "businessEntityName": "華熊營造股份有限公司",
+      "recordCount": 22,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 7.57,
+      "uniqueProjectCount": 16
     },
     {
       "businessEntityName": "地樺營造事業股份有限公司",
       "recordCount": 17,
       "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 4.88,
+      "averageDaysUntilResumeOrReview": 5.5,
       "uniqueProjectCount": 8
-    },
-    {
-      "businessEntityName": "新亞建設開發股份有限公司",
-      "recordCount": 13,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 5.31,
-      "uniqueProjectCount": 5
     },
     {
       "businessEntityName": "樹盛營造股份有限公司",
@@ -544,25 +537,25 @@
       "uniqueProjectCount": 4
     },
     {
-      "businessEntityName": "億東營造股份有限公司",
-      "recordCount": 11,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 9.27,
-      "uniqueProjectCount": 7
-    },
-    {
-      "businessEntityName": "宏林營造廠股份有限公司",
-      "recordCount": 10,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 6.7,
-      "uniqueProjectCount": 5
-    },
-    {
       "businessEntityName": "上承營造股份有限公司",
       "recordCount": 10,
       "missingResumeOrReviewDateCount": 0,
       "averageDaysUntilResumeOrReview": 8.4,
       "uniqueProjectCount": 2
+    },
+    {
+      "businessEntityName": "新亞建設開發股份有限公司",
+      "recordCount": 10,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 5.2,
+      "uniqueProjectCount": 5
+    },
+    {
+      "businessEntityName": "億東營造股份有限公司",
+      "recordCount": 10,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 9.9,
+      "uniqueProjectCount": 6
     },
     {
       "businessEntityName": "弘原營造有限公司",
@@ -572,11 +565,25 @@
       "uniqueProjectCount": 4
     },
     {
-      "businessEntityName": "金盟營造有限公司",
+      "businessEntityName": "瑞助營造股份有限公司",
+      "recordCount": 10,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 9.8,
+      "uniqueProjectCount": 2
+    },
+    {
+      "businessEntityName": "宏林營造廠股份有限公司",
       "recordCount": 9,
       "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 9.44,
-      "uniqueProjectCount": 5
+      "averageDaysUntilResumeOrReview": 7.33,
+      "uniqueProjectCount": 4
+    },
+    {
+      "businessEntityName": "璞承營造股份有限公司",
+      "recordCount": 9,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 3.89,
+      "uniqueProjectCount": 7
     },
     {
       "businessEntityName": "合聯營造股份有限公司",
@@ -600,34 +607,6 @@
       "uniqueProjectCount": 5
     },
     {
-      "businessEntityName": "瑞助營造股份有限公司",
-      "recordCount": 9,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 9.22,
-      "uniqueProjectCount": 2
-    },
-    {
-      "businessEntityName": "震昌工程股份有限公司",
-      "recordCount": 8,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 8,
-      "uniqueProjectCount": 3
-    },
-    {
-      "businessEntityName": "昶明營造股份有限公司",
-      "recordCount": 8,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 6,
-      "uniqueProjectCount": 6
-    },
-    {
-      "businessEntityName": "璞承營造股份有限公司",
-      "recordCount": 8,
-      "missingResumeOrReviewDateCount": 0,
-      "averageDaysUntilResumeOrReview": 4.13,
-      "uniqueProjectCount": 6
-    },
-    {
       "businessEntityName": "森城建設股份有限公司",
       "recordCount": 8,
       "missingResumeOrReviewDateCount": 0,
@@ -640,15 +619,36 @@
       "missingResumeOrReviewDateCount": 0,
       "averageDaysUntilResumeOrReview": 13.75,
       "uniqueProjectCount": 1
+    },
+    {
+      "businessEntityName": "豪豐營造股份有限公司",
+      "recordCount": 7,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 4,
+      "uniqueProjectCount": 7
+    },
+    {
+      "businessEntityName": "榮工工程股份有限公司",
+      "recordCount": 7,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 5.86,
+      "uniqueProjectCount": 2
+    },
+    {
+      "businessEntityName": "金盟營造有限公司",
+      "recordCount": 7,
+      "missingResumeOrReviewDateCount": 0,
+      "averageDaysUntilResumeOrReview": 10,
+      "uniqueProjectCount": 4
     }
   ],
   "byProject": [
     {
       "projectName": "（108建111）GWT宏築信義集合住宅新建工程",
-      "recordCount": 9,
+      "recordCount": 11,
       "businessEntityName": "瑞助營造股份有限公司",
       "firstStopWorkDate": "2023-10-16",
-      "latestStopWorkDate": "2026-02-09",
+      "latestStopWorkDate": "2026-06-16",
       "missingResumeOrReviewDateCount": 0
     },
     {
@@ -668,22 +668,6 @@
       "missingResumeOrReviewDateCount": 0
     },
     {
-      "projectName": "（108建130）臺北市殯葬管理處第二殯儀館二期整建工程",
-      "recordCount": 6,
-      "businessEntityName": "楊瑞禎聯合建築師事務所",
-      "firstStopWorkDate": "2021-08-12",
-      "latestStopWorkDate": "2022-12-24",
-      "missingResumeOrReviewDateCount": 0
-    },
-    {
-      "projectName": "（107建002）岳泰建設萬華區福星段集合住宅新建工程",
-      "recordCount": 6,
-      "businessEntityName": "鵬霖營造股份有限公司",
-      "firstStopWorkDate": "2021-10-12",
-      "latestStopWorkDate": "2022-10-21",
-      "missingResumeOrReviewDateCount": 0
-    },
-    {
       "projectName": "（107建193）士林區陽明段集合住宅新建工程",
       "recordCount": 6,
       "businessEntityName": "上承營造股份有限公司",
@@ -700,30 +684,6 @@
       "missingResumeOrReviewDateCount": 0
     },
     {
-      "projectName": "（108建009）光復南路集合住宅新建工程",
-      "recordCount": 5,
-      "businessEntityName": "富瑄營造股份有限公司",
-      "firstStopWorkDate": "2021-07-08",
-      "latestStopWorkDate": "2023-08-31",
-      "missingResumeOrReviewDateCount": 0
-    },
-    {
-      "projectName": "（108建186）建成綜合大樓改建工程",
-      "recordCount": 5,
-      "businessEntityName": "勁強營造有限公司",
-      "firstStopWorkDate": "2021-08-21",
-      "latestStopWorkDate": "2022-05-06",
-      "missingResumeOrReviewDateCount": 0
-    },
-    {
-      "projectName": "（109建101）和歌誠美新建工程",
-      "recordCount": 5,
-      "businessEntityName": "擎安工程有限公司",
-      "firstStopWorkDate": "2021-10-08",
-      "latestStopWorkDate": "2024-08-18",
-      "missingResumeOrReviewDateCount": 0
-    },
-    {
       "projectName": "（108建050）內湖321K01停車場新建工程",
       "recordCount": 5,
       "businessEntityName": "登山營造股份有限公司",
@@ -737,6 +697,14 @@
       "businessEntityName": "宏林營造廠股份有限公司",
       "firstStopWorkDate": "2022-01-07",
       "latestStopWorkDate": "2023-07-01",
+      "missingResumeOrReviewDateCount": 0
+    },
+    {
+      "projectName": "（107建002）岳泰建設萬華區福星段集合住宅新建工程",
+      "recordCount": 5,
+      "businessEntityName": "鵬霖營造股份有限公司",
+      "firstStopWorkDate": "2022-01-07",
+      "latestStopWorkDate": "2022-10-21",
       "missingResumeOrReviewDateCount": 0
     },
     {
@@ -780,46 +748,78 @@
       "missingResumeOrReviewDateCount": 0
     },
     {
-      "projectName": "（109建116）大同區大同段522等4筆地號新建工程",
+      "projectName": "（108建249）南京S2住宅新建工程",
       "recordCount": 4,
-      "businessEntityName": "興澤營造股份有限公司",
-      "firstStopWorkDate": "2021-07-31",
-      "latestStopWorkDate": "2023-01-05",
+      "businessEntityName": "崇偉營造工程股份有限公司",
+      "firstStopWorkDate": "2021-11-06",
+      "latestStopWorkDate": "2022-12-05",
+      "missingResumeOrReviewDateCount": 1
+    },
+    {
+      "projectName": "（108建173）詔安建設中山松悅新建工程",
+      "recordCount": 4,
+      "businessEntityName": "山發營造股份有限公司",
+      "firstStopWorkDate": "2021-12-02",
+      "latestStopWorkDate": "2023-11-30",
       "missingResumeOrReviewDateCount": 0
     },
     {
-      "projectName": "（107建085）臺北市萬華區青年公共住宅二期統包工程",
+      "projectName": "（109建123）臺北市敦化國小校舍拆除改建工程主體工程",
       "recordCount": 4,
-      "businessEntityName": "偉銓營造有限公司",
-      "firstStopWorkDate": "2021-08-27",
-      "latestStopWorkDate": "2022-08-20",
+      "businessEntityName": "莊輝和（即萬邦建築師事務所）",
+      "firstStopWorkDate": "2022-01-01",
+      "latestStopWorkDate": "2022-07-09",
       "missingResumeOrReviewDateCount": 0
     },
     {
-      "projectName": "（108建057）華誼民權大同段新建工程",
+      "projectName": "（108建210）臺北南港生技產業大樓（BOT）新建工程",
       "recordCount": 4,
-      "businessEntityName": "震昌工程股份有限公司",
-      "firstStopWorkDate": "2021-09-26",
-      "latestStopWorkDate": "2023-11-05",
+      "businessEntityName": "遠揚營造工程股份有限公司",
+      "firstStopWorkDate": "2022-04-06",
+      "latestStopWorkDate": "2022-05-18",
+      "missingResumeOrReviewDateCount": 0
+    },
+    {
+      "projectName": "（108建009）光復南路集合住宅新建工程",
+      "recordCount": 4,
+      "businessEntityName": "富瑄營造股份有限公司",
+      "firstStopWorkDate": "2022-04-10",
+      "latestStopWorkDate": "2023-08-31",
+      "missingResumeOrReviewDateCount": 0
+    },
+    {
+      "projectName": "（108建130）臺北市殯葬管理處第二殯儀館二期整建工程",
+      "recordCount": 4,
+      "businessEntityName": "楊瑞禎聯合建築師事務所",
+      "firstStopWorkDate": "2022-06-18",
+      "latestStopWorkDate": "2022-12-24",
+      "missingResumeOrReviewDateCount": 0
+    },
+    {
+      "projectName": "（108建075）碩河信義A7商業大樓新建工程",
+      "recordCount": 4,
+      "businessEntityName": "大陸工程股份有限公司",
+      "firstStopWorkDate": "2022-08-13",
+      "latestStopWorkDate": "2023-08-25",
       "missingResumeOrReviewDateCount": 0
     }
   ],
   "byStopWorkReasonCategory": [
     {
       "stopWorkReasonCategory": "fall_prevention",
-      "count": 572
+      "count": 569
     },
     {
       "stopWorkReasonCategory": "scaffold",
-      "count": 269
+      "count": 251
     },
     {
       "stopWorkReasonCategory": "opening_or_edge",
-      "count": 94
+      "count": 87
     },
     {
       "stopWorkReasonCategory": "electrical",
-      "count": 4
+      "count": 3
     },
     {
       "stopWorkReasonCategory": "lifting_equipment",
@@ -827,15 +827,15 @@
     },
     {
       "stopWorkReasonCategory": "excavation",
-      "count": 10
+      "count": 9
     },
     {
       "stopWorkReasonCategory": "fire_or_hot_work",
-      "count": 10
+      "count": 8
     },
     {
       "stopWorkReasonCategory": "machinery",
-      "count": 21
+      "count": 20
     },
     {
       "stopWorkReasonCategory": "protective_equipment",
@@ -843,7 +843,7 @@
     },
     {
       "stopWorkReasonCategory": "other",
-      "count": 62
+      "count": 63
     },
     {
       "stopWorkReasonCategory": "unknown",
@@ -853,11 +853,11 @@
   "byStopWorkScopeCategory": [
     {
       "stopWorkScopeCategory": "entire_site",
-      "count": 258
+      "count": 266
     },
     {
       "stopWorkScopeCategory": "scaffold",
-      "count": 425
+      "count": 402
     },
     {
       "stopWorkScopeCategory": "exterior_wall",
@@ -865,11 +865,11 @@
     },
     {
       "stopWorkScopeCategory": "opening_or_edge",
-      "count": 8
+      "count": 7
     },
     {
       "stopWorkScopeCategory": "floor_or_area",
-      "count": 274
+      "count": 261
     },
     {
       "stopWorkScopeCategory": "equipment",
@@ -877,7 +877,7 @@
     },
     {
       "stopWorkScopeCategory": "other",
-      "count": 73
+      "count": 70
     },
     {
       "stopWorkScopeCategory": "unknown",
@@ -887,39 +887,39 @@
   "topReasonKeywords": [
     {
       "keyword": "開口",
-      "count": 753
+      "count": 727
     },
     {
       "keyword": "施工架",
-      "count": 518
+      "count": 497
     },
     {
       "keyword": "安全網",
-      "count": 482
+      "count": 483
     },
     {
       "keyword": "護欄",
-      "count": 475
+      "count": 477
     },
     {
       "keyword": "護蓋",
-      "count": 393
+      "count": 397
     },
     {
       "keyword": "防墜",
-      "count": 334
+      "count": 331
     },
     {
       "keyword": "安全帶",
-      "count": 258
+      "count": 261
     },
     {
       "keyword": "邊緣",
-      "count": 256
+      "count": 259
     },
     {
       "keyword": "墜落",
-      "count": 34
+      "count": 33
     },
     {
       "keyword": "開挖",
@@ -927,13 +927,13 @@
     },
     {
       "keyword": "感電",
-      "count": 5
+      "count": 4
     }
   ],
   "topScopeKeywords": [
     {
       "keyword": "施工架",
-      "count": 640
+      "count": 622
     },
     {
       "keyword": "開口",
@@ -944,10 +944,6 @@
       "count": 6
     },
     {
-      "keyword": "邊緣",
-      "count": 3
-    },
-    {
       "keyword": "防墜",
       "count": 2
     },
@@ -957,6 +953,10 @@
     },
     {
       "keyword": "安全網",
+      "count": 2
+    },
+    {
+      "keyword": "邊緣",
       "count": 2
     },
     {

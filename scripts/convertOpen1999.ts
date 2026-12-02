@@ -12,6 +12,7 @@ import {
   deduplicateRecords
 } from '../src/lib/open1999';
 import type { Open1999Record } from '../src/types/open1999';
+import { conversionFiles } from './officialData';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rawDir = path.join(root, 'data/raw/open1999');
@@ -22,7 +23,8 @@ async function main(): Promise<void> {
   await mkdir(rawDir, { recursive: true });
   await mkdir(publicDataDir, { recursive: true });
 
-  const files = (await readdir(rawDir)).filter((file) => file.toLowerCase().endsWith('.csv')).sort();
+  const { files, refresh } = await conversionFiles(rawDir, true);
+  const refreshedMonths = new Set(refresh?.resources.map((resource) => resource.period));
   const records: Open1999Record[] = [];
   let inputRecords = 0;
   let skippedRecords = 0;
@@ -38,6 +40,7 @@ async function main(): Promise<void> {
     parsed.data.forEach((row, index) => {
       try {
         const record = buildOpen1999Record(row, file, index);
+        if (record && !file.startsWith('refresh-staged/') && refreshedMonths.has(record.createdAt.slice(0, 7))) return;
         if (record) records.push(record);
         else skippedRecords += 1;
       } catch {
@@ -62,7 +65,10 @@ async function main(): Promise<void> {
   await writeJson('open1999-category-summary.json', aggregateByCategory(publicRecords));
   await writeJson('open1999-hotspots.json', aggregateByHotspot(publicRecords));
   await writeJson('open1999-time-summary.json', aggregateByTime(publicRecords));
-  await writeJson('conversion-report.json', report);
+  let previousReport: Record<string, unknown> = {};
+  try { previousReport = JSON.parse(await readFile(path.join(publicDataDir, 'conversion-report.json'), 'utf8')); }
+  catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
+  await writeJson('conversion-report.json', { ...previousReport, ...report });
 
   console.log(`Converted ${publicRecords.length}/${inputRecords} records from ${files.length} CSV file(s).`);
   if (skippedRecords) console.log(`Skipped ${skippedRecords} incomplete or unsupported row(s).`);

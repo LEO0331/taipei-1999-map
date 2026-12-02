@@ -120,6 +120,7 @@ export function buildStreetlightRecord(row: Record<string, unknown>, sourceFileN
 
 export function deduplicateStreetlightRecords(records: StreetlightRepairRecord[]): { records: StreetlightRepairRecord[]; duplicates: number; conflicts: string[] } {
   const seen = new Map<string, StreetlightRepairRecord>();
+  const reportIds = new Set<string>();
   const conflicts: string[] = [];
   let duplicates = 0;
   for (const record of records) {
@@ -128,8 +129,8 @@ export function deduplicateStreetlightRecords(records: StreetlightRepairRecord[]
       duplicates += 1;
       continue;
     }
-    const sameId = [...seen.values()].find((existing) => existing.reportId === record.reportId);
-    if (sameId) conflicts.push(record.reportId);
+    if (reportIds.has(record.reportId)) conflicts.push(record.reportId);
+    reportIds.add(record.reportId);
     seen.set(key, record);
   }
   return { records: [...seen.values()], duplicates, conflicts: [...new Set(conflicts)].slice(0, 20) };

@@ -5,28 +5,28 @@
   "top1999ServiceGroup": "waste_cleaning",
   "topStreetlightIssueType": "light_out",
   "constructionAudit": {
-    "totalRecords": 718,
+    "totalRecords": 816,
     "minAuditDate": "2022-01-12",
-    "maxAuditDate": "2026-03-27",
-    "latestAuditQuarter": "2026-Q1",
-    "uniqueProjectCount": 583,
-    "responsibleAgencyCount": 173,
-    "contractorCount": 347,
-    "designUnitCount": 267,
-    "supervisionUnitCount": 233,
-    "projectManagementUnitCount": 22,
-    "recordsWithAuditScore": 718,
-    "recordsWithContractAmount": 718,
-    "recordsWithDeductionPoints": 718,
-    "recordsWithNotes": 718,
-    "totalContractAmountThousandNtd": 542683727,
-    "averageContractAmountThousandNtd": 755826.92,
-    "averageAuditScore": 82.49,
+    "maxAuditDate": "2026-09-30",
+    "latestAuditQuarter": "2026-Q3",
+    "uniqueProjectCount": 655,
+    "responsibleAgencyCount": 186,
+    "contractorCount": 380,
+    "designUnitCount": 288,
+    "supervisionUnitCount": 250,
+    "projectManagementUnitCount": 23,
+    "recordsWithAuditScore": 816,
+    "recordsWithContractAmount": 816,
+    "recordsWithDeductionPoints": 816,
+    "recordsWithNotes": 816,
+    "totalContractAmountThousandNtd": 619213717,
+    "averageContractAmountThousandNtd": 758840.34,
+    "averageAuditScore": 82.5,
     "medianAuditScore": 82,
-    "totalContractorDeductionPoints": 25,
-    "totalSupervisionDeductionPoints": 25,
+    "totalContractorDeductionPoints": 33,
+    "totalSupervisionDeductionPoints": 27,
     "totalPcmDeductionPoints": 1,
-    "totalDeductionPoints": 51,
+    "totalDeductionPoints": 61,
     "byAuditQuarter": [
       {
         "auditQuarter": "2022-Q1",
@@ -146,105 +146,126 @@
         "averageAuditScore": 83.2,
         "totalContractAmountThousandNtd": 42146509,
         "totalDeductionPoints": 6
+      },
+      {
+        "auditQuarter": "2026-Q2",
+        "recordCount": 55,
+        "averageAuditScore": 82.65,
+        "totalContractAmountThousandNtd": 58909578,
+        "totalDeductionPoints": 8
+      },
+      {
+        "auditQuarter": "2026-Q3",
+        "recordCount": 43,
+        "averageAuditScore": 82.44,
+        "totalContractAmountThousandNtd": 17620412,
+        "totalDeductionPoints": 2
       }
     ],
     "byResponsibleAgency": [
       {
         "responsibleAgency": "臺北市政府工務局新建工程處",
-        "recordCount": 67,
-        "averageAuditScore": 83.61,
-        "totalContractAmountThousandNtd": 87814636,
+        "recordCount": 79,
+        "averageAuditScore": 83.56,
+        "totalContractAmountThousandNtd": 116647889,
         "totalDeductionPoints": 6
       },
       {
         "responsibleAgency": "臺北市政府工務局水利工程處",
-        "recordCount": 57,
-        "averageAuditScore": 82.6,
-        "totalContractAmountThousandNtd": 24836799,
+        "recordCount": 66,
+        "averageAuditScore": 82.58,
+        "totalContractAmountThousandNtd": 26082755,
         "totalDeductionPoints": 1
       },
       {
-        "responsibleAgency": "臺北市政府都市發展局",
-        "recordCount": 43,
-        "averageAuditScore": 82.7,
-        "totalContractAmountThousandNtd": 76505682,
-        "totalDeductionPoints": 0
-      },
-      {
         "responsibleAgency": "臺北市政府工務局公園路燈工程管理處",
-        "recordCount": 40,
-        "averageAuditScore": 82.7,
-        "totalContractAmountThousandNtd": 1241670,
-        "totalDeductionPoints": 2
+        "recordCount": 50,
+        "averageAuditScore": 82.56,
+        "totalContractAmountThousandNtd": 1838365,
+        "totalDeductionPoints": 8
       },
       {
         "responsibleAgency": "臺北自來水事業處",
-        "recordCount": 38,
-        "averageAuditScore": 83.08,
-        "totalContractAmountThousandNtd": 20813165,
+        "recordCount": 46,
+        "averageAuditScore": 83.11,
+        "totalContractAmountThousandNtd": 26544615,
+        "totalDeductionPoints": 0
+      },
+      {
+        "responsibleAgency": "臺北市政府都市發展局",
+        "recordCount": 45,
+        "averageAuditScore": 82.8,
+        "totalContractAmountThousandNtd": 79774682,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市政府工務局大地工程處",
-        "recordCount": 35,
-        "averageAuditScore": 83.57,
-        "totalContractAmountThousandNtd": 2756398,
+        "recordCount": 41,
+        "averageAuditScore": 83.54,
+        "totalContractAmountThousandNtd": 2937644,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市政府工務局衛生下水道工程處",
-        "recordCount": 33,
-        "averageAuditScore": 83.33,
-        "totalContractAmountThousandNtd": 13657780,
+        "recordCount": 40,
+        "averageAuditScore": 83.45,
+        "totalContractAmountThousandNtd": 14552133,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市政府捷運工程局第二區工程處",
-        "recordCount": 18,
-        "averageAuditScore": 84.44,
-        "totalContractAmountThousandNtd": 87063308,
+        "recordCount": 21,
+        "averageAuditScore": 84.52,
+        "totalContractAmountThousandNtd": 104949465,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市政府文化局",
-        "recordCount": 15,
-        "averageAuditScore": 81.87,
-        "totalContractAmountThousandNtd": 1333823,
+        "recordCount": 17,
+        "averageAuditScore": 81.76,
+        "totalContractAmountThousandNtd": 1412153,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市政府捷運工程局第一區工程處",
-        "recordCount": 14,
-        "averageAuditScore": 84.57,
-        "totalContractAmountThousandNtd": 79515375,
-        "totalDeductionPoints": 0
-      },
-      {
-        "responsibleAgency": "臺北市交通管制工程處",
-        "recordCount": 13,
-        "averageAuditScore": 81.23,
-        "totalContractAmountThousandNtd": 220736,
-        "totalDeductionPoints": 0
-      },
-      {
-        "responsibleAgency": "臺北市市場處",
-        "recordCount": 12,
-        "averageAuditScore": 81.33,
-        "totalContractAmountThousandNtd": 1897740,
+        "recordCount": 16,
+        "averageAuditScore": 84.5,
+        "totalContractAmountThousandNtd": 90214115,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北大眾捷運股份有限公司",
-        "recordCount": 12,
-        "averageAuditScore": 81.17,
-        "totalContractAmountThousandNtd": 2693871,
+        "recordCount": 15,
+        "averageAuditScore": 81.33,
+        "totalContractAmountThousandNtd": 6316400,
+        "totalDeductionPoints": 0
+      },
+      {
+        "responsibleAgency": "臺北市市場處",
+        "recordCount": 14,
+        "averageAuditScore": 81.43,
+        "totalContractAmountThousandNtd": 2072207,
+        "totalDeductionPoints": 0
+      },
+      {
+        "responsibleAgency": "臺北市交通管制工程處",
+        "recordCount": 14,
+        "averageAuditScore": 81.36,
+        "totalContractAmountThousandNtd": 248176,
         "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北市停車管理工程處",
-        "recordCount": 12,
-        "averageAuditScore": 82.25,
-        "totalContractAmountThousandNtd": 7918819,
+        "recordCount": 14,
+        "averageAuditScore": 82.14,
+        "totalContractAmountThousandNtd": 7945903,
+        "totalDeductionPoints": 0
+      },
+      {
+        "responsibleAgency": "臺北自來水事業處陽明營業分處",
+        "recordCount": 10,
+        "averageAuditScore": 82.2,
+        "totalContractAmountThousandNtd": 314317,
         "totalDeductionPoints": 0
       },
       {
@@ -255,18 +276,18 @@
         "totalDeductionPoints": 0
       },
       {
+        "responsibleAgency": "臺北自來水事業處東區營業分處",
+        "recordCount": 8,
+        "averageAuditScore": 82.13,
+        "totalContractAmountThousandNtd": 288020,
+        "totalDeductionPoints": 0
+      },
+      {
         "responsibleAgency": "臺北市政府體育局",
         "recordCount": 8,
         "averageAuditScore": 81.38,
         "totalContractAmountThousandNtd": 1348945,
         "totalDeductionPoints": 3
-      },
-      {
-        "responsibleAgency": "臺北自來水事業處陽明營業分處",
-        "recordCount": 8,
-        "averageAuditScore": 82.25,
-        "totalContractAmountThousandNtd": 240522,
-        "totalDeductionPoints": 0
       },
       {
         "responsibleAgency": "臺北自來水事業處工程總隊",
@@ -276,33 +297,26 @@
         "totalDeductionPoints": 0
       },
       {
-        "responsibleAgency": "臺北自來水事業處東區營業分處",
+        "responsibleAgency": "臺北自來水事業處西區營業分處",
         "recordCount": 7,
         "averageAuditScore": 82.29,
-        "totalContractAmountThousandNtd": 279470,
-        "totalDeductionPoints": 0
-      },
-      {
-        "responsibleAgency": "臺北市政府工務局新建工程處東區工務所",
-        "recordCount": 6,
-        "averageAuditScore": 82.33,
-        "totalContractAmountThousandNtd": 598210,
+        "totalContractAmountThousandNtd": 199550,
         "totalDeductionPoints": 0
       }
     ],
     "byContractor": [
       {
         "contractor": "大陸工程股份有限公司",
-        "recordCount": 12,
-        "averageAuditScore": 84.5,
-        "totalContractAmountThousandNtd": 62473320,
+        "recordCount": 14,
+        "averageAuditScore": 84.57,
+        "totalContractAmountThousandNtd": 75531480,
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "曜鼎營造有限公司",
+        "contractor": "福清營造股份有限公司",
         "recordCount": 11,
-        "averageAuditScore": 83.45,
-        "totalContractAmountThousandNtd": 294959,
+        "averageAuditScore": 84.82,
+        "totalContractAmountThousandNtd": 12659290,
         "totalDeductionPoints": 0
       },
       {
@@ -313,6 +327,13 @@
         "totalDeductionPoints": 0
       },
       {
+        "contractor": "曜鼎營造有限公司",
+        "recordCount": 11,
+        "averageAuditScore": 83.45,
+        "totalContractAmountThousandNtd": 294959,
+        "totalDeductionPoints": 0
+      },
+      {
         "contractor": "新亞建設開發股份有限公司",
         "recordCount": 11,
         "averageAuditScore": 82.09,
@@ -320,10 +341,24 @@
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "福清營造股份有限公司",
+        "contractor": "協翔營造工程股份有限公司",
         "recordCount": 10,
-        "averageAuditScore": 84.6,
-        "totalContractAmountThousandNtd": 11586790,
+        "averageAuditScore": 84.4,
+        "totalContractAmountThousandNtd": 411976,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "碧城興業股份有限公司",
+        "recordCount": 10,
+        "averageAuditScore": 82.5,
+        "totalContractAmountThousandNtd": 459885,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "富士山營造有限公司",
+        "recordCount": 9,
+        "averageAuditScore": 83.67,
+        "totalContractAmountThousandNtd": 243664,
         "totalDeductionPoints": 0
       },
       {
@@ -334,24 +369,38 @@
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "碧城興業股份有限公司",
-        "recordCount": 9,
-        "averageAuditScore": 82.56,
-        "totalContractAmountThousandNtd": 419885,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "協翔營造工程股份有限公司",
-        "recordCount": 9,
-        "averageAuditScore": 84.44,
-        "totalContractAmountThousandNtd": 384456,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "富士山營造有限公司",
+        "contractor": "啟揚環境有限公司",
         "recordCount": 7,
-        "averageAuditScore": 84,
-        "totalContractAmountThousandNtd": 194854,
+        "averageAuditScore": 82.29,
+        "totalContractAmountThousandNtd": 321811,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "登煌營造有限公司",
+        "recordCount": 7,
+        "averageAuditScore": 82.71,
+        "totalContractAmountThousandNtd": 90381,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "益廣營造有限公司",
+        "recordCount": 7,
+        "averageAuditScore": 83.43,
+        "totalContractAmountThousandNtd": 205906,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "東鑫龍營造有限公司",
+        "recordCount": 7,
+        "averageAuditScore": 83.29,
+        "totalContractAmountThousandNtd": 666520,
+        "totalDeductionPoints": 0
+      },
+      {
+        "contractor": "春原營造股份有限公司",
+        "recordCount": 7,
+        "averageAuditScore": 84.14,
+        "totalContractAmountThousandNtd": 13165000,
         "totalDeductionPoints": 0
       },
       {
@@ -369,38 +418,24 @@
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "登煌營造有限公司",
+        "contractor": "鋼成營造股份有限公司",
         "recordCount": 6,
-        "averageAuditScore": 82.67,
-        "totalContractAmountThousandNtd": 77417,
+        "averageAuditScore": 81.67,
+        "totalContractAmountThousandNtd": 292877,
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "啟揚環境有限公司",
+        "contractor": "廣信工程股份有限公司",
         "recordCount": 6,
-        "averageAuditScore": 82,
-        "totalContractAmountThousandNtd": 215000,
+        "averageAuditScore": 83.5,
+        "totalContractAmountThousandNtd": 669426,
         "totalDeductionPoints": 0
       },
       {
-        "contractor": "達欣工程股份有限公司",
+        "contractor": "皇昌營造股份有限公司",
         "recordCount": 6,
-        "averageAuditScore": 85.33,
-        "totalContractAmountThousandNtd": 63480000,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "春原營造股份有限公司",
-        "recordCount": 6,
-        "averageAuditScore": 83.83,
-        "totalContractAmountThousandNtd": 10947100,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "東鑫龍營造有限公司",
-        "recordCount": 6,
-        "averageAuditScore": 83,
-        "totalContractAmountThousandNtd": 572920,
+        "averageAuditScore": 85.5,
+        "totalContractAmountThousandNtd": 35946800,
         "totalDeductionPoints": 0
       },
       {
@@ -408,27 +443,6 @@
         "recordCount": 6,
         "averageAuditScore": 82.67,
         "totalContractAmountThousandNtd": 196493,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "興成營造有限公司",
-        "recordCount": 5,
-        "averageAuditScore": 83.8,
-        "totalContractAmountThousandNtd": 144809,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "品昱營造工程股份有限公司",
-        "recordCount": 5,
-        "averageAuditScore": 83.6,
-        "totalContractAmountThousandNtd": 248309,
-        "totalDeductionPoints": 0
-      },
-      {
-        "contractor": "益廣營造有限公司",
-        "recordCount": 5,
-        "averageAuditScore": 83.6,
-        "totalContractAmountThousandNtd": 148210,
         "totalDeductionPoints": 0
       }
     ],
@@ -439,11 +453,11 @@
       },
       {
         "auditScoreBand": "good",
-        "count": 694
+        "count": 790
       },
       {
         "auditScoreBand": "fair",
-        "count": 24
+        "count": 26
       },
       {
         "auditScoreBand": "needs_attention",
@@ -461,7 +475,7 @@
     "byNotificationMethod": [
       {
         "notificationMethod": "不預先通知",
-        "count": 562
+        "count": 660
       },
       {
         "notificationMethod": "不預先",
@@ -470,54 +484,18 @@
     ]
   },
   "stopResumeWork": {
-    "totalRecords": 1043,
-    "minStopWorkDate": "2021-05-04",
-    "maxStopWorkDate": "2026-04-27",
-    "latestStopWorkMonth": "2026-04",
-    "uniqueProjectCount": 688,
-    "uniqueBusinessEntityCount": 461,
-    "recordsWithResumeOrReviewDate": 1017,
-    "recordsMissingResumeOrReviewDate": 26,
-    "averageDaysUntilResumeOrReview": 9.48,
+    "totalRecords": 1011,
+    "minStopWorkDate": "2021-11-01",
+    "maxStopWorkDate": "2026-10-31",
+    "latestStopWorkMonth": "2026-10",
+    "uniqueProjectCount": 675,
+    "uniqueBusinessEntityCount": 455,
+    "recordsWithResumeOrReviewDate": 982,
+    "recordsMissingResumeOrReviewDate": 29,
+    "averageDaysUntilResumeOrReview": 10.2,
     "medianDaysUntilResumeOrReview": 5,
-    "maxDaysUntilResumeOrReview": 163,
+    "maxDaysUntilResumeOrReview": 188,
     "byStopWorkMonth": [
-      {
-        "stopWorkMonthKey": "2021-05",
-        "recordCount": 9,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 6.78
-      },
-      {
-        "stopWorkMonthKey": "2021-06",
-        "recordCount": 5,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 6
-      },
-      {
-        "stopWorkMonthKey": "2021-07",
-        "recordCount": 14,
-        "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 7
-      },
-      {
-        "stopWorkMonthKey": "2021-08",
-        "recordCount": 18,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 7.78
-      },
-      {
-        "stopWorkMonthKey": "2021-09",
-        "recordCount": 17,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 7.71
-      },
-      {
-        "stopWorkMonthKey": "2021-10",
-        "recordCount": 17,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 7.41
-      },
       {
         "stopWorkMonthKey": "2021-11",
         "recordCount": 37,
@@ -821,46 +799,70 @@
       {
         "stopWorkMonthKey": "2026-01",
         "recordCount": 8,
-        "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 9.14
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 27.88
       },
       {
         "stopWorkMonthKey": "2026-02",
         "recordCount": 11,
-        "missingResumeOrReviewDateCount": 2,
-        "averageDaysUntilResumeOrReview": 9.22
+        "missingResumeOrReviewDateCount": 1,
+        "averageDaysUntilResumeOrReview": 27.1
       },
       {
         "stopWorkMonthKey": "2026-03",
         "recordCount": 11,
-        "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 8.8
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 12.64
       },
       {
         "stopWorkMonthKey": "2026-04",
         "recordCount": 9,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 5.89
+      },
+      {
+        "stopWorkMonthKey": "2026-05",
+        "recordCount": 11,
+        "missingResumeOrReviewDateCount": 2,
+        "averageDaysUntilResumeOrReview": 16
+      },
+      {
+        "stopWorkMonthKey": "2026-06",
+        "recordCount": 9,
         "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 3.63
+        "averageDaysUntilResumeOrReview": 10.25
+      },
+      {
+        "stopWorkMonthKey": "2026-07",
+        "recordCount": 8,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 16
+      },
+      {
+        "stopWorkMonthKey": "2026-08",
+        "recordCount": 11,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 13
+      },
+      {
+        "stopWorkMonthKey": "2026-09",
+        "recordCount": 3,
+        "missingResumeOrReviewDateCount": 1,
+        "averageDaysUntilResumeOrReview": 5.5
+      },
+      {
+        "stopWorkMonthKey": "2026-10",
+        "recordCount": 6,
+        "missingResumeOrReviewDateCount": 4,
+        "averageDaysUntilResumeOrReview": 10.5
       }
     ],
     "byStopWorkQuarter": [
       {
-        "stopWorkQuarter": "2021-Q2",
-        "recordCount": 14,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 6.5
-      },
-      {
-        "stopWorkQuarter": "2021-Q3",
-        "recordCount": 49,
-        "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 7.54
-      },
-      {
         "stopWorkQuarter": "2021-Q4",
-        "recordCount": 81,
+        "recordCount": 64,
         "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 5.13
+        "averageDaysUntilResumeOrReview": 4.51
       },
       {
         "stopWorkQuarter": "2022-Q1",
@@ -961,44 +963,49 @@
       {
         "stopWorkQuarter": "2026-Q1",
         "recordCount": 30,
-        "missingResumeOrReviewDateCount": 4,
-        "averageDaysUntilResumeOrReview": 9.04
+        "missingResumeOrReviewDateCount": 1,
+        "averageDaysUntilResumeOrReview": 21.83
       },
       {
         "stopWorkQuarter": "2026-Q2",
-        "recordCount": 9,
+        "recordCount": 29,
+        "missingResumeOrReviewDateCount": 3,
+        "averageDaysUntilResumeOrReview": 10.73
+      },
+      {
+        "stopWorkQuarter": "2026-Q3",
+        "recordCount": 22,
         "missingResumeOrReviewDateCount": 1,
-        "averageDaysUntilResumeOrReview": 3.63
+        "averageDaysUntilResumeOrReview": 13.43
+      },
+      {
+        "stopWorkQuarter": "2026-Q4",
+        "recordCount": 6,
+        "missingResumeOrReviewDateCount": 4,
+        "averageDaysUntilResumeOrReview": 10.5
       }
     ],
     "byBusinessEntity": [
       {
-        "businessEntityName": "華熊營造股份有限公司",
-        "recordCount": 22,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 7.9,
-        "uniqueProjectCount": 18
-      },
-      {
         "businessEntityName": "大陸工程股份有限公司",
         "recordCount": 22,
         "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 16.73,
+        "averageDaysUntilResumeOrReview": 14.09,
         "uniqueProjectCount": 12
+      },
+      {
+        "businessEntityName": "華熊營造股份有限公司",
+        "recordCount": 22,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 7.57,
+        "uniqueProjectCount": 16
       },
       {
         "businessEntityName": "地樺營造事業股份有限公司",
         "recordCount": 17,
         "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 4.88,
+        "averageDaysUntilResumeOrReview": 5.5,
         "uniqueProjectCount": 8
-      },
-      {
-        "businessEntityName": "新亞建設開發股份有限公司",
-        "recordCount": 13,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 5.31,
-        "uniqueProjectCount": 5
       },
       {
         "businessEntityName": "樹盛營造股份有限公司",
@@ -1015,25 +1022,25 @@
         "uniqueProjectCount": 4
       },
       {
-        "businessEntityName": "億東營造股份有限公司",
-        "recordCount": 11,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 9.27,
-        "uniqueProjectCount": 7
-      },
-      {
-        "businessEntityName": "宏林營造廠股份有限公司",
-        "recordCount": 10,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 6.7,
-        "uniqueProjectCount": 5
-      },
-      {
         "businessEntityName": "上承營造股份有限公司",
         "recordCount": 10,
         "missingResumeOrReviewDateCount": 0,
         "averageDaysUntilResumeOrReview": 8.4,
         "uniqueProjectCount": 2
+      },
+      {
+        "businessEntityName": "新亞建設開發股份有限公司",
+        "recordCount": 10,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 5.2,
+        "uniqueProjectCount": 5
+      },
+      {
+        "businessEntityName": "億東營造股份有限公司",
+        "recordCount": 10,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 9.9,
+        "uniqueProjectCount": 6
       },
       {
         "businessEntityName": "弘原營造有限公司",
@@ -1043,11 +1050,25 @@
         "uniqueProjectCount": 4
       },
       {
-        "businessEntityName": "金盟營造有限公司",
+        "businessEntityName": "瑞助營造股份有限公司",
+        "recordCount": 10,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 9.8,
+        "uniqueProjectCount": 2
+      },
+      {
+        "businessEntityName": "宏林營造廠股份有限公司",
         "recordCount": 9,
         "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 9.44,
-        "uniqueProjectCount": 5
+        "averageDaysUntilResumeOrReview": 7.33,
+        "uniqueProjectCount": 4
+      },
+      {
+        "businessEntityName": "璞承營造股份有限公司",
+        "recordCount": 9,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 3.89,
+        "uniqueProjectCount": 7
       },
       {
         "businessEntityName": "合聯營造股份有限公司",
@@ -1071,34 +1092,6 @@
         "uniqueProjectCount": 5
       },
       {
-        "businessEntityName": "瑞助營造股份有限公司",
-        "recordCount": 9,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 9.22,
-        "uniqueProjectCount": 2
-      },
-      {
-        "businessEntityName": "震昌工程股份有限公司",
-        "recordCount": 8,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 8,
-        "uniqueProjectCount": 3
-      },
-      {
-        "businessEntityName": "昶明營造股份有限公司",
-        "recordCount": 8,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 6,
-        "uniqueProjectCount": 6
-      },
-      {
-        "businessEntityName": "璞承營造股份有限公司",
-        "recordCount": 8,
-        "missingResumeOrReviewDateCount": 0,
-        "averageDaysUntilResumeOrReview": 4.13,
-        "uniqueProjectCount": 6
-      },
-      {
         "businessEntityName": "森城建設股份有限公司",
         "recordCount": 8,
         "missingResumeOrReviewDateCount": 0,
@@ -1111,15 +1104,36 @@
         "missingResumeOrReviewDateCount": 0,
         "averageDaysUntilResumeOrReview": 13.75,
         "uniqueProjectCount": 1
+      },
+      {
+        "businessEntityName": "豪豐營造股份有限公司",
+        "recordCount": 7,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 4,
+        "uniqueProjectCount": 7
+      },
+      {
+        "businessEntityName": "榮工工程股份有限公司",
+        "recordCount": 7,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 5.86,
+        "uniqueProjectCount": 2
+      },
+      {
+        "businessEntityName": "金盟營造有限公司",
+        "recordCount": 7,
+        "missingResumeOrReviewDateCount": 0,
+        "averageDaysUntilResumeOrReview": 10,
+        "uniqueProjectCount": 4
       }
     ],
     "byProject": [
       {
         "projectName": "（108建111）GWT宏築信義集合住宅新建工程",
-        "recordCount": 9,
+        "recordCount": 11,
         "businessEntityName": "瑞助營造股份有限公司",
         "firstStopWorkDate": "2023-10-16",
-        "latestStopWorkDate": "2026-02-09",
+        "latestStopWorkDate": "2026-06-16",
         "missingResumeOrReviewDateCount": 0
       },
       {
@@ -1139,22 +1153,6 @@
         "missingResumeOrReviewDateCount": 0
       },
       {
-        "projectName": "（108建130）臺北市殯葬管理處第二殯儀館二期整建工程",
-        "recordCount": 6,
-        "businessEntityName": "楊瑞禎聯合建築師事務所",
-        "firstStopWorkDate": "2021-08-12",
-        "latestStopWorkDate": "2022-12-24",
-        "missingResumeOrReviewDateCount": 0
-      },
-      {
-        "projectName": "（107建002）岳泰建設萬華區福星段集合住宅新建工程",
-        "recordCount": 6,
-        "businessEntityName": "鵬霖營造股份有限公司",
-        "firstStopWorkDate": "2021-10-12",
-        "latestStopWorkDate": "2022-10-21",
-        "missingResumeOrReviewDateCount": 0
-      },
-      {
         "projectName": "（107建193）士林區陽明段集合住宅新建工程",
         "recordCount": 6,
         "businessEntityName": "上承營造股份有限公司",
@@ -1171,30 +1169,6 @@
         "missingResumeOrReviewDateCount": 0
       },
       {
-        "projectName": "（108建009）光復南路集合住宅新建工程",
-        "recordCount": 5,
-        "businessEntityName": "富瑄營造股份有限公司",
-        "firstStopWorkDate": "2021-07-08",
-        "latestStopWorkDate": "2023-08-31",
-        "missingResumeOrReviewDateCount": 0
-      },
-      {
-        "projectName": "（108建186）建成綜合大樓改建工程",
-        "recordCount": 5,
-        "businessEntityName": "勁強營造有限公司",
-        "firstStopWorkDate": "2021-08-21",
-        "latestStopWorkDate": "2022-05-06",
-        "missingResumeOrReviewDateCount": 0
-      },
-      {
-        "projectName": "（109建101）和歌誠美新建工程",
-        "recordCount": 5,
-        "businessEntityName": "擎安工程有限公司",
-        "firstStopWorkDate": "2021-10-08",
-        "latestStopWorkDate": "2024-08-18",
-        "missingResumeOrReviewDateCount": 0
-      },
-      {
         "projectName": "（108建050）內湖321K01停車場新建工程",
         "recordCount": 5,
         "businessEntityName": "登山營造股份有限公司",
@@ -1208,6 +1182,14 @@
         "businessEntityName": "宏林營造廠股份有限公司",
         "firstStopWorkDate": "2022-01-07",
         "latestStopWorkDate": "2023-07-01",
+        "missingResumeOrReviewDateCount": 0
+      },
+      {
+        "projectName": "（107建002）岳泰建設萬華區福星段集合住宅新建工程",
+        "recordCount": 5,
+        "businessEntityName": "鵬霖營造股份有限公司",
+        "firstStopWorkDate": "2022-01-07",
+        "latestStopWorkDate": "2022-10-21",
         "missingResumeOrReviewDateCount": 0
       },
       {
@@ -1251,46 +1233,78 @@
         "missingResumeOrReviewDateCount": 0
       },
       {
-        "projectName": "（109建116）大同區大同段522等4筆地號新建工程",
+        "projectName": "（108建249）南京S2住宅新建工程",
         "recordCount": 4,
-        "businessEntityName": "興澤營造股份有限公司",
-        "firstStopWorkDate": "2021-07-31",
-        "latestStopWorkDate": "2023-01-05",
+        "businessEntityName": "崇偉營造工程股份有限公司",
+        "firstStopWorkDate": "2021-11-06",
+        "latestStopWorkDate": "2022-12-05",
+        "missingResumeOrReviewDateCount": 1
+      },
+      {
+        "projectName": "（108建173）詔安建設中山松悅新建工程",
+        "recordCount": 4,
+        "businessEntityName": "山發營造股份有限公司",
+        "firstStopWorkDate": "2021-12-02",
+        "latestStopWorkDate": "2023-11-30",
         "missingResumeOrReviewDateCount": 0
       },
       {
-        "projectName": "（107建085）臺北市萬華區青年公共住宅二期統包工程",
+        "projectName": "（109建123）臺北市敦化國小校舍拆除改建工程主體工程",
         "recordCount": 4,
-        "businessEntityName": "偉銓營造有限公司",
-        "firstStopWorkDate": "2021-08-27",
-        "latestStopWorkDate": "2022-08-20",
+        "businessEntityName": "莊輝和（即萬邦建築師事務所）",
+        "firstStopWorkDate": "2022-01-01",
+        "latestStopWorkDate": "2022-07-09",
         "missingResumeOrReviewDateCount": 0
       },
       {
-        "projectName": "（108建057）華誼民權大同段新建工程",
+        "projectName": "（108建210）臺北南港生技產業大樓（BOT）新建工程",
         "recordCount": 4,
-        "businessEntityName": "震昌工程股份有限公司",
-        "firstStopWorkDate": "2021-09-26",
-        "latestStopWorkDate": "2023-11-05",
+        "businessEntityName": "遠揚營造工程股份有限公司",
+        "firstStopWorkDate": "2022-04-06",
+        "latestStopWorkDate": "2022-05-18",
+        "missingResumeOrReviewDateCount": 0
+      },
+      {
+        "projectName": "（108建009）光復南路集合住宅新建工程",
+        "recordCount": 4,
+        "businessEntityName": "富瑄營造股份有限公司",
+        "firstStopWorkDate": "2022-04-10",
+        "latestStopWorkDate": "2023-08-31",
+        "missingResumeOrReviewDateCount": 0
+      },
+      {
+        "projectName": "（108建130）臺北市殯葬管理處第二殯儀館二期整建工程",
+        "recordCount": 4,
+        "businessEntityName": "楊瑞禎聯合建築師事務所",
+        "firstStopWorkDate": "2022-06-18",
+        "latestStopWorkDate": "2022-12-24",
+        "missingResumeOrReviewDateCount": 0
+      },
+      {
+        "projectName": "（108建075）碩河信義A7商業大樓新建工程",
+        "recordCount": 4,
+        "businessEntityName": "大陸工程股份有限公司",
+        "firstStopWorkDate": "2022-08-13",
+        "latestStopWorkDate": "2023-08-25",
         "missingResumeOrReviewDateCount": 0
       }
     ],
     "byStopWorkReasonCategory": [
       {
         "stopWorkReasonCategory": "fall_prevention",
-        "count": 572
+        "count": 569
       },
       {
         "stopWorkReasonCategory": "scaffold",
-        "count": 269
+        "count": 251
       },
       {
         "stopWorkReasonCategory": "opening_or_edge",
-        "count": 94
+        "count": 87
       },
       {
         "stopWorkReasonCategory": "electrical",
-        "count": 4
+        "count": 3
       },
       {
         "stopWorkReasonCategory": "lifting_equipment",
@@ -1298,15 +1312,15 @@
       },
       {
         "stopWorkReasonCategory": "excavation",
-        "count": 10
+        "count": 9
       },
       {
         "stopWorkReasonCategory": "fire_or_hot_work",
-        "count": 10
+        "count": 8
       },
       {
         "stopWorkReasonCategory": "machinery",
-        "count": 21
+        "count": 20
       },
       {
         "stopWorkReasonCategory": "protective_equipment",
@@ -1314,7 +1328,7 @@
       },
       {
         "stopWorkReasonCategory": "other",
-        "count": 62
+        "count": 63
       },
       {
         "stopWorkReasonCategory": "unknown",
@@ -1324,11 +1338,11 @@
     "byStopWorkScopeCategory": [
       {
         "stopWorkScopeCategory": "entire_site",
-        "count": 258
+        "count": 266
       },
       {
         "stopWorkScopeCategory": "scaffold",
-        "count": 425
+        "count": 402
       },
       {
         "stopWorkScopeCategory": "exterior_wall",
@@ -1336,11 +1350,11 @@
       },
       {
         "stopWorkScopeCategory": "opening_or_edge",
-        "count": 8
+        "count": 7
       },
       {
         "stopWorkScopeCategory": "floor_or_area",
-        "count": 274
+        "count": 261
       },
       {
         "stopWorkScopeCategory": "equipment",
@@ -1348,7 +1362,7 @@
       },
       {
         "stopWorkScopeCategory": "other",
-        "count": 73
+        "count": 70
       },
       {
         "stopWorkScopeCategory": "unknown",
@@ -1358,39 +1372,39 @@
     "topReasonKeywords": [
       {
         "keyword": "開口",
-        "count": 753
+        "count": 727
       },
       {
         "keyword": "施工架",
-        "count": 518
+        "count": 497
       },
       {
         "keyword": "安全網",
-        "count": 482
+        "count": 483
       },
       {
         "keyword": "護欄",
-        "count": 475
+        "count": 477
       },
       {
         "keyword": "護蓋",
-        "count": 393
+        "count": 397
       },
       {
         "keyword": "防墜",
-        "count": 334
+        "count": 331
       },
       {
         "keyword": "安全帶",
-        "count": 258
+        "count": 261
       },
       {
         "keyword": "邊緣",
-        "count": 256
+        "count": 259
       },
       {
         "keyword": "墜落",
-        "count": 34
+        "count": 33
       },
       {
         "keyword": "開挖",
@@ -1398,13 +1412,13 @@
       },
       {
         "keyword": "感電",
-        "count": 5
+        "count": 4
       }
     ],
     "topScopeKeywords": [
       {
         "keyword": "施工架",
-        "count": 640
+        "count": 622
       },
       {
         "keyword": "開口",
@@ -1415,10 +1429,6 @@
         "count": 6
       },
       {
-        "keyword": "邊緣",
-        "count": 3
-      },
-      {
         "keyword": "防墜",
         "count": 2
       },
@@ -1428,6 +1438,10 @@
       },
       {
         "keyword": "安全網",
+        "count": 2
+      },
+      {
+        "keyword": "邊緣",
         "count": 2
       },
       {

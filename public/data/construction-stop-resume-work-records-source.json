@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-02T00:45:19.024Z",
+  "datasetPage": "https://data.taipei/dataset/detail?id=49802349-ad4e-4551-be78-668e247f4d16",
+  "resources": [
+    {
+      "id": "4d5627ca-17ac-4da9-9464-9e72cef1ee4a",
+      "resourceName": "揭示臺北市遭勞動檢查處處分停工之案件相關內容。",
+      "fileName": "refresh-staged/4d5627ca-17ac-4da9-9464-9e72cef1ee4a-22e407c1a25e05d36a6c4050b24449a060da92c3755ba938cad80fe561ad6065.csv",
+      "url": "https://data.taipei/api/dataset/49802349-ad4e-4551-be78-668e247f4d16/resource/4d5627ca-17ac-4da9-9464-9e72cef1ee4a/download",
+      "downloadedAt": "2026-12-02T00:45:19.024Z",
+      "publishedAt": "2026-11-16 11:34:06",
+      "sha256": "22e407c1a25e05d36a6c4050b24449a060da92c3755ba938cad80fe561ad6065",
+      "bytes": 252486,
+      "rowCount": 1011,
+      "encoding": "UTF-8"
+    }
+  ]
+}

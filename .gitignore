@@ -6,3 +6,4 @@ vite.config.d.ts
 .omx
 /data/raw/open1999/civic-staged/
 /.tmp/
+/data/raw/*/refresh-staged/

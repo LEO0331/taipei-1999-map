@@ -44,7 +44,7 @@ export function parseTaiwanDate(raw: unknown): { raw?: string; date?: string; ye
 }
 
 export function parseResourceQuarterFromName(resourceName: string): Pick<PublicWorksConstructionAuditRecord, 'resourceQuarterRaw' | 'resourceRocYear' | 'resourceYear' | 'resourceQuarter' | 'resourceQuarterKey'> & { warning?: string } {
-  const match = resourceName.match(/(\d{2,3})年第?\s*([1-4])季/);
+  const match = resourceName.normalize('NFKC').replace(/\s+/g, '').match(/(\d{2,3})年第?([1-4])季/);
   if (!match) return { warning: resourceName };
   const resourceRocYear = Number(match[1]);
   const resourceQuarter = Number(match[2]) as 1 | 2 | 3 | 4;
