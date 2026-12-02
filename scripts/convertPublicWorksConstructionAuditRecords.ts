@@ -11,6 +11,7 @@ import {
   deduplicateConstructionAuditRecords
 } from '../src/lib/constructionAudit';
 import type { PublicWorksConstructionAuditRecord } from '../src/types/constructionAudit';
+import { conversionFiles } from './officialData';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rawDir = path.join(root, 'data/raw/public-works-construction-audit-records');
@@ -19,8 +20,8 @@ const publicDataDir = path.join(root, 'public/data');
 async function main(): Promise<void> {
   await mkdir(rawDir, { recursive: true });
   await mkdir(publicDataDir, { recursive: true });
-  const files = (await readdir(rawDir)).filter((file) => file.toLowerCase().endsWith('.csv')).sort();
-  const index = await readJson<{ resources?: Array<{ fileName: string; resourceName: string; url: string; rowCount: number; downloadedAt: string; bytes: number; encoding: string }> }>(path.join(rawDir, 'resource-index.json'), {});
+  const { files, refresh } = await conversionFiles(rawDir);
+  const index = refresh ?? await readJson<{ resources?: Array<{ fileName: string; resourceName: string; url: string; rowCount: number; downloadedAt: string; bytes: number; encoding: string }> }>(path.join(rawDir, 'resource-index.json'), {});
   const records: PublicWorksConstructionAuditRecord[] = [];
   const warnings: string[] = [];
   let inputRows = 0;
@@ -85,7 +86,7 @@ function trimKeys(row: Record<string, unknown>): Record<string, unknown> {
 }
 
 async function buildDashboardSummary(constructionAudit: ReturnType<typeof buildConstructionAuditSummary>) {
-  const existing = await readJson<Record<string, unknown>>(path.join(publicDataDir, 'service-records-summary.json'), {});
+  const existing = await readJson<Record<string, unknown>>(path.join(publicDataDir, 'taipei-1999-dashboard-summary.json'), {});
   return { ...existing, constructionAudit };
 }
 

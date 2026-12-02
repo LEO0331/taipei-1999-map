@@ -156,6 +156,30 @@
       "dependencies": ["feat-018"],
       "status": "done",
       "evidence": "npm audit reports zero vulnerabilities. init.ps1 passed 102 tests and the production build. Pages build and actionlint passed. Frontend artifacts and the existing Civic snapshot match baseline. Isolated official refresh verified six complete months."
+    },
+    {
+      "id": "feat-020",
+      "name": "Refresh existing official datasets",
+      "description": "Refresh existing 1999, Civic, streetlight, construction audit and stop/resume modules from validated official files, reconciling replacement resources.",
+      "dependencies": ["feat-019"],
+      "status": "done",
+      "evidence": "Validated official originals: Explorer 150,000 through October 2026; Civic May–October; streetlight 85,402 through 2025; audits 816 through Q3; stop/resume 1,011 replacement rows through October. 106 tests and production build passed; final selector/report fixes passed 12 focused tests. New originals ignored; source provenance published."
+    },
+    {
+      "id": "feat-021",
+      "name": "Selected public-works statistics",
+      "description": "Add a bilingual lazy-loaded statistics module for road maintenance, excavation applications and streetlight inventories with separate units and reporting periods.",
+      "dependencies": ["feat-020"],
+      "status": "done",
+      "evidence": "4,540 curated observations from 166,602 validated rows; refresh/offline rebuild pass; nine pipeline/presentation tests and production build pass. Browser confirmed 177,216 lights for October 2026 and 5,367 excavation records for 2026 Q3 with year filter and English toggle."
+    },
+    {
+      "id": "feat-022",
+      "name": "Petition publication-cohort analysis",
+      "description": "Publish aggregate-only petition category and agency counts for six verified publication months with consistent filters and recorded/missing closure-date counts.",
+      "dependencies": ["feat-021"],
+      "status": "done",
+      "evidence": "May–October originals yield 265,350 recorded rows, 11,083 allowlisted aggregate cells and 22,225 missing closure dates. Refresh and offline rebuild pass. Final init.ps1 passes 125 tests across 20 files and production build; Pages build and diff check pass. Browser verified four combined filters (159 rows / 17 missing), bilingual labels, mobile navigation and production Pages paths."
     }
   ]
 }

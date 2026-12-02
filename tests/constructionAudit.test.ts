@@ -19,6 +19,8 @@ describe('construction audit conversion helpers', () => {
 
   it('parses resource quarter names and contract amount units', () => {
     expect(parseResourceQuarterFromName('臺北市政府施工查核情形一覽表_115年第1季')).toMatchObject({ resourceRocYear: 115, resourceYear: 2026, resourceQuarter: 1, resourceQuarterKey: '2026-Q1' });
+    expect(parseResourceQuarterFromName('臺北市政府施工查核情形一覽表_115年第２季')).toMatchObject({ resourceYear: 2026, resourceQuarter: 2, resourceQuarterKey: '2026-Q2' });
+    expect(parseResourceQuarterFromName('臺北市政府施工查核情形一覽表_113 年第 3 季')).toMatchObject({ resourceYear: 2024, resourceQuarter: 3, resourceQuarterKey: '2024-Q3' });
     expect(parseContractAmountThousandNtd('1,234千元')).toMatchObject({ contractAmountThousandNtd: 1234, contractAmountNtd: 1234000 });
   });
 

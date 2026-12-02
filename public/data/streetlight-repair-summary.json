@@ -1,14 +1,14 @@
 {
-  "totalRecords": 65022,
-  "uniqueReportIdCount": 65021,
+  "totalRecords": 85402,
+  "uniqueReportIdCount": 85401,
   "minReportedAt": "2021-01-01T03:56:00+08:00",
-  "maxReportedAt": "2024-12-31T22:12:00+08:00",
-  "yearCount": 4,
+  "maxReportedAt": "2025-12-31T22:31:00+08:00",
+  "yearCount": 5,
   "districtCount": 12,
   "invalidDistrictCount": 9,
-  "missingLocationCount": 8,
+  "missingLocationCount": 9,
   "missingIssueDescriptionCount": 4,
-  "urgentRecordCount": 571,
+  "urgentRecordCount": 761,
   "byYear": [
     {
       "year": 2021,
@@ -25,6 +25,10 @@
     {
       "year": 2024,
       "recordCount": 20666
+    },
+    {
+      "year": 2025,
+      "recordCount": 20380
     }
   ],
   "byMonth": [
@@ -363,6 +367,90 @@
       "month": 12,
       "recordCount": 1405,
       "urgentRecordCount": 25
+    },
+    {
+      "periodKey": "2025-01",
+      "year": 2025,
+      "month": 1,
+      "recordCount": 981,
+      "urgentRecordCount": 13
+    },
+    {
+      "periodKey": "2025-02",
+      "year": 2025,
+      "month": 2,
+      "recordCount": 1175,
+      "urgentRecordCount": 14
+    },
+    {
+      "periodKey": "2025-03",
+      "year": 2025,
+      "month": 3,
+      "recordCount": 1859,
+      "urgentRecordCount": 19
+    },
+    {
+      "periodKey": "2025-04",
+      "year": 2025,
+      "month": 4,
+      "recordCount": 1494,
+      "urgentRecordCount": 16
+    },
+    {
+      "periodKey": "2025-05",
+      "year": 2025,
+      "month": 5,
+      "recordCount": 1590,
+      "urgentRecordCount": 8
+    },
+    {
+      "periodKey": "2025-06",
+      "year": 2025,
+      "month": 6,
+      "recordCount": 1557,
+      "urgentRecordCount": 12
+    },
+    {
+      "periodKey": "2025-07",
+      "year": 2025,
+      "month": 7,
+      "recordCount": 1506,
+      "urgentRecordCount": 20
+    },
+    {
+      "periodKey": "2025-08",
+      "year": 2025,
+      "month": 8,
+      "recordCount": 2217,
+      "urgentRecordCount": 33
+    },
+    {
+      "periodKey": "2025-09",
+      "year": 2025,
+      "month": 9,
+      "recordCount": 1766,
+      "urgentRecordCount": 12
+    },
+    {
+      "periodKey": "2025-10",
+      "year": 2025,
+      "month": 10,
+      "recordCount": 2394,
+      "urgentRecordCount": 15
+    },
+    {
+      "periodKey": "2025-11",
+      "year": 2025,
+      "month": 11,
+      "recordCount": 2186,
+      "urgentRecordCount": 13
+    },
+    {
+      "periodKey": "2025-12",
+      "year": 2025,
+      "month": 12,
+      "recordCount": 1655,
+      "urgentRecordCount": 15
     }
   ],
   "byDistrict": [
@@ -370,20 +458,20 @@
       "district": "文山區",
       "latitude": 24.9886,
       "longitude": 121.5736,
-      "recordCount": 7855,
-      "urgentRecordCount": 45,
+      "recordCount": 10236,
+      "urgentRecordCount": 58,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 6167
+          "count": 7995
         },
         {
           "issueType": "multiple_lights",
-          "count": 1283
+          "count": 1589
         },
         {
           "issueType": "other",
-          "count": 1040
+          "count": 1416
         }
       ]
     },
@@ -391,62 +479,20 @@
       "district": "北投區",
       "latitude": 25.131,
       "longitude": 121.501,
-      "recordCount": 7232,
-      "urgentRecordCount": 56,
+      "recordCount": 9387,
+      "urgentRecordCount": 78,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 5441
+          "count": 7083
         },
         {
           "issueType": "other",
-          "count": 1166
+          "count": 1476
         },
         {
           "issueType": "multiple_lights",
-          "count": 1099
-        }
-      ]
-    },
-    {
-      "district": "士林區",
-      "latitude": 25.095,
-      "longitude": 121.5246,
-      "recordCount": 6495,
-      "urgentRecordCount": 59,
-      "topIssueTypes": [
-        {
-          "issueType": "light_out",
-          "count": 5001
-        },
-        {
-          "issueType": "multiple_lights",
-          "count": 962
-        },
-        {
-          "issueType": "other",
-          "count": 924
-        }
-      ]
-    },
-    {
-      "district": "內湖區",
-      "latitude": 25.0837,
-      "longitude": 121.5924,
-      "recordCount": 6305,
-      "urgentRecordCount": 69,
-      "topIssueTypes": [
-        {
-          "issueType": "light_out",
-          "count": 4642
-        },
-        {
-          "issueType": "multiple_lights",
-          "count": 929
-        },
-        {
-          "issueType": "other",
-          "count": 916
+          "count": 1425
         }
       ]
     },
@@ -454,20 +500,62 @@
       "district": "大安區",
       "latitude": 25.0268,
       "longitude": 121.543,
-      "recordCount": 6233,
-      "urgentRecordCount": 56,
+      "recordCount": 8453,
+      "urgentRecordCount": 73,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 4763
+          "count": 6514
         },
         {
           "issueType": "multiple_lights",
-          "count": 989
+          "count": 1288
         },
         {
           "issueType": "other",
-          "count": 954
+          "count": 1254
+        }
+      ]
+    },
+    {
+      "district": "士林區",
+      "latitude": 25.095,
+      "longitude": 121.5246,
+      "recordCount": 8292,
+      "urgentRecordCount": 73,
+      "topIssueTypes": [
+        {
+          "issueType": "light_out",
+          "count": 6352
+        },
+        {
+          "issueType": "multiple_lights",
+          "count": 1230
+        },
+        {
+          "issueType": "other",
+          "count": 1211
+        }
+      ]
+    },
+    {
+      "district": "內湖區",
+      "latitude": 25.0837,
+      "longitude": 121.5924,
+      "recordCount": 8230,
+      "urgentRecordCount": 93,
+      "topIssueTypes": [
+        {
+          "issueType": "light_out",
+          "count": 6106
+        },
+        {
+          "issueType": "multiple_lights",
+          "count": 1182
+        },
+        {
+          "issueType": "other",
+          "count": 1181
         }
       ]
     },
@@ -475,20 +563,20 @@
       "district": "中山區",
       "latitude": 25.0642,
       "longitude": 121.5335,
-      "recordCount": 5683,
-      "urgentRecordCount": 81,
+      "recordCount": 7832,
+      "urgentRecordCount": 99,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 4180
+          "count": 5848
         },
         {
           "issueType": "other",
-          "count": 891
+          "count": 1192
         },
         {
           "issueType": "multiple_lights",
-          "count": 852
+          "count": 1157
         }
       ]
     },
@@ -496,20 +584,20 @@
       "district": "信義區",
       "latitude": 25.033,
       "longitude": 121.5668,
-      "recordCount": 5021,
-      "urgentRecordCount": 47,
+      "recordCount": 6934,
+      "urgentRecordCount": 74,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 3772
+          "count": 5219
         },
         {
           "issueType": "other",
-          "count": 783
+          "count": 1056
         },
         {
           "issueType": "multiple_lights",
-          "count": 683
+          "count": 914
         }
       ]
     },
@@ -517,20 +605,20 @@
       "district": "中正區",
       "latitude": 25.0324,
       "longitude": 121.5199,
-      "recordCount": 4693,
-      "urgentRecordCount": 47,
+      "recordCount": 6222,
+      "urgentRecordCount": 67,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 3567
+          "count": 4684
         },
         {
           "issueType": "multiple_lights",
-          "count": 846
+          "count": 1160
         },
         {
           "issueType": "other",
-          "count": 670
+          "count": 901
         }
       ]
     },
@@ -538,20 +626,20 @@
       "district": "萬華區",
       "latitude": 25.033,
       "longitude": 121.497,
-      "recordCount": 4342,
-      "urgentRecordCount": 28,
+      "recordCount": 5464,
+      "urgentRecordCount": 34,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 3462
+          "count": 4338
         },
         {
           "issueType": "multiple_lights",
-          "count": 801
+          "count": 955
         },
         {
           "issueType": "other",
-          "count": 532
+          "count": 687
         }
       ]
     },
@@ -559,20 +647,20 @@
       "district": "南港區",
       "latitude": 25.0327,
       "longitude": 121.6112,
-      "recordCount": 4111,
-      "urgentRecordCount": 27,
+      "recordCount": 5216,
+      "urgentRecordCount": 36,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 3212
+          "count": 4088
         },
         {
           "issueType": "multiple_lights",
-          "count": 599
+          "count": 719
         },
         {
           "issueType": "other",
-          "count": 548
+          "count": 686
         }
       ]
     },
@@ -580,20 +668,20 @@
       "district": "松山區",
       "latitude": 25.0497,
       "longitude": 121.5778,
-      "recordCount": 3618,
-      "urgentRecordCount": 21,
+      "recordCount": 4774,
+      "urgentRecordCount": 33,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 2798
+          "count": 3696
         },
         {
           "issueType": "multiple_lights",
-          "count": 518
+          "count": 682
         },
         {
           "issueType": "other",
-          "count": 500
+          "count": 666
         }
       ]
     },
@@ -601,20 +689,20 @@
       "district": "大同區",
       "latitude": 25.0634,
       "longitude": 121.513,
-      "recordCount": 3425,
-      "urgentRecordCount": 35,
+      "recordCount": 4353,
+      "urgentRecordCount": 43,
       "topIssueTypes": [
         {
           "issueType": "light_out",
-          "count": 2674
+          "count": 3392
         },
         {
           "issueType": "multiple_lights",
-          "count": 441
+          "count": 597
         },
         {
           "issueType": "other",
-          "count": 432
+          "count": 563
         }
       ]
     }
@@ -622,35 +710,35 @@
   "byIssueType": [
     {
       "issueType": "light_out",
-      "count": 49682
+      "count": 65318
     },
     {
       "issueType": "multiple_lights",
-      "count": 10003
+      "count": 12899
     },
     {
       "issueType": "other",
-      "count": 9359
+      "count": 12292
     },
     {
       "issueType": "pole_or_fixture_damage",
-      "count": 3445
+      "count": 4396
     },
     {
       "issueType": "cover_or_lamp_damage",
-      "count": 1675
+      "count": 2176
     },
     {
       "issueType": "wire_or_electrical",
-      "count": 1257
+      "count": 1625
     },
     {
       "issueType": "urgent",
-      "count": 571
+      "count": 761
     },
     {
       "issueType": "always_on",
-      "count": 300
+      "count": 347
     },
     {
       "issueType": "unclear",
@@ -660,251 +748,251 @@
   "byHour": [
     {
       "hour": 0,
-      "recordCount": 1261
+      "recordCount": 1691
     },
     {
       "hour": 1,
-      "recordCount": 742
+      "recordCount": 1021
     },
     {
       "hour": 2,
-      "recordCount": 367
+      "recordCount": 489
     },
     {
       "hour": 3,
-      "recordCount": 238
+      "recordCount": 339
     },
     {
       "hour": 4,
-      "recordCount": 312
+      "recordCount": 430
     },
     {
       "hour": 5,
-      "recordCount": 358
+      "recordCount": 500
     },
     {
       "hour": 6,
-      "recordCount": 501
+      "recordCount": 660
     },
     {
       "hour": 7,
-      "recordCount": 618
+      "recordCount": 789
     },
     {
       "hour": 8,
-      "recordCount": 1571
+      "recordCount": 1999
     },
     {
       "hour": 9,
-      "recordCount": 2542
+      "recordCount": 3228
     },
     {
       "hour": 10,
-      "recordCount": 2442
+      "recordCount": 3057
     },
     {
       "hour": 11,
-      "recordCount": 2141
+      "recordCount": 2739
     },
     {
       "hour": 12,
-      "recordCount": 1300
+      "recordCount": 1637
     },
     {
       "hour": 13,
-      "recordCount": 1464
+      "recordCount": 1928
     },
     {
       "hour": 14,
-      "recordCount": 1646
+      "recordCount": 2148
     },
     {
       "hour": 15,
-      "recordCount": 1759
+      "recordCount": 2241
     },
     {
       "hour": 16,
-      "recordCount": 1833
+      "recordCount": 2359
     },
     {
       "hour": 17,
-      "recordCount": 3551
+      "recordCount": 4778
     },
     {
       "hour": 18,
-      "recordCount": 9117
+      "recordCount": 12029
     },
     {
       "hour": 19,
-      "recordCount": 11776
+      "recordCount": 15535
     },
     {
       "hour": 20,
-      "recordCount": 7999
+      "recordCount": 10587
     },
     {
       "hour": 21,
-      "recordCount": 5730
+      "recordCount": 7601
     },
     {
       "hour": 22,
-      "recordCount": 3782
+      "recordCount": 4986
     },
     {
       "hour": 23,
-      "recordCount": 1972
+      "recordCount": 2631
     }
   ],
   "byWeekday": [
     {
       "weekday": 0,
-      "recordCount": 6576
+      "recordCount": 8598
     },
     {
       "weekday": 1,
-      "recordCount": 10968
+      "recordCount": 14221
     },
     {
       "weekday": 2,
-      "recordCount": 10279
+      "recordCount": 13524
     },
     {
       "weekday": 3,
-      "recordCount": 9456
+      "recordCount": 12749
     },
     {
       "weekday": 4,
-      "recordCount": 9687
+      "recordCount": 12920
     },
     {
       "weekday": 5,
-      "recordCount": 10138
+      "recordCount": 13121
     },
     {
       "weekday": 6,
-      "recordCount": 7918
+      "recordCount": 10269
     }
   ],
   "byRoadName": [
     {
       "roadName": "水源路",
-      "recordCount": 252
+      "recordCount": 325
     },
     {
       "roadName": "松山路",
-      "recordCount": 225
+      "recordCount": 281
     },
     {
       "roadName": "碧山路",
-      "recordCount": 199
+      "recordCount": 253
     },
     {
       "roadName": "老泉街45巷",
-      "recordCount": 191
+      "recordCount": 251
     },
     {
       "roadName": "竹子湖路",
-      "recordCount": 141
+      "recordCount": 188
     },
     {
       "roadName": "福德街221巷",
-      "recordCount": 131
+      "recordCount": 164
     },
     {
       "roadName": "復興北路",
-      "recordCount": 125
-    },
-    {
-      "roadName": "福德街251巷",
-      "recordCount": 120
-    },
-    {
-      "roadName": "塔悠路",
-      "recordCount": 115
+      "recordCount": 160
     },
     {
       "roadName": "新生南路二段",
-      "recordCount": 114
-    },
-    {
-      "roadName": "民權西路",
-      "recordCount": 114
+      "recordCount": 159
     },
     {
       "roadName": "濱江街",
-      "recordCount": 112
-    },
-    {
-      "roadName": "紗帽路",
-      "recordCount": 111
-    },
-    {
-      "roadName": "中正路",
-      "recordCount": 103
+      "recordCount": 152
     },
     {
       "roadName": "信義路五段150巷",
-      "recordCount": 101
+      "recordCount": 152
+    },
+    {
+      "roadName": "福德街251巷",
+      "recordCount": 148
+    },
+    {
+      "roadName": "紗帽路",
+      "recordCount": 146
+    },
+    {
+      "roadName": "民權西路",
+      "recordCount": 142
+    },
+    {
+      "roadName": "新生南路一段",
+      "recordCount": 139
+    },
+    {
+      "roadName": "中正路",
+      "recordCount": 138
+    },
+    {
+      "roadName": "塔悠路",
+      "recordCount": 134
     },
     {
       "roadName": "敦化南路二段",
-      "recordCount": 100
-    },
-    {
-      "roadName": "崇德街",
-      "recordCount": 96
-    },
-    {
-      "roadName": "泉源路",
-      "recordCount": 95
-    },
-    {
-      "roadName": "潭美街",
-      "recordCount": 94
-    },
-    {
-      "roadName": "登山路",
-      "recordCount": 93
-    },
-    {
-      "roadName": "康樂街",
-      "recordCount": 90
-    },
-    {
-      "roadName": "北安路",
-      "recordCount": 88
-    },
-    {
-      "roadName": "青年公園",
-      "recordCount": 88
+      "recordCount": 133
     },
     {
       "roadName": "松江路",
-      "recordCount": 87
+      "recordCount": 126
     },
     {
-      "roadName": "環河南路三段",
-      "recordCount": 86
+      "roadName": "華中河濱公園",
+      "recordCount": 126
     },
     {
-      "roadName": "民大道四段",
-      "recordCount": 84
+      "roadName": "無名巷",
+      "recordCount": 122
     },
     {
-      "roadName": "溫泉路",
-      "recordCount": 84
+      "roadName": "潭美街",
+      "recordCount": 122
+    },
+    {
+      "roadName": "北安路",
+      "recordCount": 121
+    },
+    {
+      "roadName": "民族東路",
+      "recordCount": 118
+    },
+    {
+      "roadName": "崇德街",
+      "recordCount": 118
+    },
+    {
+      "roadName": "泉源路",
+      "recordCount": 117
+    },
+    {
+      "roadName": "康樂街",
+      "recordCount": 114
+    },
+    {
+      "roadName": "登山路",
+      "recordCount": 114
     },
     {
       "roadName": "新光路二段",
-      "recordCount": 83
+      "recordCount": 114
     },
     {
-      "roadName": "湖底路",
-      "recordCount": 82
+      "roadName": "路",
+      "recordCount": 114
     },
     {
-      "roadName": "敦化北路",
-      "recordCount": 82
+      "roadName": "基隆路一段",
+      "recordCount": 112
     }
   ]
 }

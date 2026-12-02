@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-02T00:45:04.814Z",
+  "datasetPage": "https://data.taipei/dataset/detail?id=0219b559-c9e4-4efe-93f0-9961360bd7bf",
+  "resources": [
+    {
+      "id": "ca6c4a8e-f979-4b3c-83cc-36c040ec0c4d",
+      "resourceName": "臺北市路燈維修資料2025",
+      "fileName": "refresh-staged/ca6c4a8e-f979-4b3c-83cc-36c040ec0c4d-96ee1bb3591d51a64bcd31ae99f504b1844b0e5b2b812ec8c97938adeb9f4050.csv",
+      "url": "https://data.taipei/api/dataset/0219b559-c9e4-4efe-93f0-9961360bd7bf/resource/ca6c4a8e-f979-4b3c-83cc-36c040ec0c4d/download",
+      "downloadedAt": "2026-12-02T00:45:04.814Z",
+      "publishedAt": "2026-07-22 16:33:10",
+      "sha256": "96ee1bb3591d51a64bcd31ae99f504b1844b0e5b2b812ec8c97938adeb9f4050",
+      "bytes": 3047311,
+      "rowCount": 20380,
+      "encoding": "UTF-8"
+    },
+    {
+      "id": "744baade-200a-4cc3-a90d-f2a7edd6695d",
+      "resourceName": "臺北市路燈維修資料2024",
+      "fileName": "refresh-staged/744baade-200a-4cc3-a90d-f2a7edd6695d-47ac290a5658ed9c59884aef101023980b91eb2b1bf8f92c86640d4f59779461.csv",
+      "url": "https://data.taipei/api/dataset/0219b559-c9e4-4efe-93f0-9961360bd7bf/resource/744baade-200a-4cc3-a90d-f2a7edd6695d/download",
+      "downloadedAt": "2026-12-02T00:45:04.814Z",
+      "publishedAt": "2025-09-09 14:12:17",
+      "sha256": "47ac290a5658ed9c59884aef101023980b91eb2b1bf8f92c86640d4f59779461",
+      "bytes": 3041085,
+      "rowCount": 20667,
+      "encoding": "UTF-8"
+    },
+    {
+      "id": "83c94967-5c53-4f71-8663-c18f55729168",
+      "resourceName": "臺北市路燈維修資料2021~2023",
+      "fileName": "refresh-staged/83c94967-5c53-4f71-8663-c18f55729168-c75e1ba3c79251c5d419c48872bbba3eea7e54fa6372804ffc7058060c7694be.csv",
+      "url": "https://data.taipei/api/dataset/0219b559-c9e4-4efe-93f0-9961360bd7bf/resource/83c94967-5c53-4f71-8663-c18f55729168/download",
+      "downloadedAt": "2026-12-02T00:45:04.814Z",
+      "publishedAt": "2025-09-09 11:40:43",
+      "sha256": "c75e1ba3c79251c5d419c48872bbba3eea7e54fa6372804ffc7058060c7694be",
+      "bytes": 6156324,
+      "rowCount": 44364,
+      "encoding": "utf-8"
+    }
+  ]
+}

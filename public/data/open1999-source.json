@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-02T00:44:06.908Z",
+  "datasetPage": "https://data.taipei/dataset/detail?id=b796f87a-0ed8-4e57-89f6-225a4941b1ed",
+  "resources": [
+    {
+      "id": "3542f91f-bf48-4db9-91d9-4f4b5c78b629",
+      "resourceName": "1999_115年10月份派工資料",
+      "fileName": "refresh-staged/3542f91f-bf48-4db9-91d9-4f4b5c78b629-a832ba214c429b00a008a725234ee83087a823b3dc469b2027ea00b2c6a740ca.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/3542f91f-bf48-4db9-91d9-4f4b5c78b629/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-11-04 18:34:02",
+      "sha256": "a832ba214c429b00a008a725234ee83087a823b3dc469b2027ea00b2c6a740ca",
+      "bytes": 1588267,
+      "rowCount": 15347,
+      "encoding": "UTF-8",
+      "period": "2026-10"
+    },
+    {
+      "id": "5b51c017-392f-4ce1-94eb-703e9badb9b8",
+      "resourceName": "1999_115年9月份派工資料",
+      "fileName": "refresh-staged/5b51c017-392f-4ce1-94eb-703e9badb9b8-a53551c2147722406a4fde90f6240dee2890ed958d02d5aac87571494f5337a3.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/5b51c017-392f-4ce1-94eb-703e9badb9b8/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-10-05 11:37:50",
+      "sha256": "a53551c2147722406a4fde90f6240dee2890ed958d02d5aac87571494f5337a3",
+      "bytes": 1445146,
+      "rowCount": 14015,
+      "encoding": "UTF-8",
+      "period": "2026-09"
+    },
+    {
+      "id": "8d3af146-6112-4836-bfa4-28e0cf4b2237",
+      "resourceName": "1999_115年8月份派工資料",
+      "fileName": "refresh-staged/8d3af146-6112-4836-bfa4-28e0cf4b2237-cc6ae7b6e14dcc7666a300e80097f6586dea369a3261b85cfc29853f34716f67.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/8d3af146-6112-4836-bfa4-28e0cf4b2237/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-09-04 12:49:28",
+      "sha256": "cc6ae7b6e14dcc7666a300e80097f6586dea369a3261b85cfc29853f34716f67",
+      "bytes": 1532718,
+      "rowCount": 14854,
+      "encoding": "UTF-8",
+      "period": "2026-08"
+    },
+    {
+      "id": "2369db47-8e7e-487c-a198-a93ad63f7e7c",
+      "resourceName": "1999_115年7月份派工資料",
+      "fileName": "refresh-staged/2369db47-8e7e-487c-a198-a93ad63f7e7c-ac7dc5effcd930356edd304ec8767f0701a6e52c0993a3c99fabbf8163e3490c.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/2369db47-8e7e-487c-a198-a93ad63f7e7c/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-08-04 16:01:30",
+      "sha256": "ac7dc5effcd930356edd304ec8767f0701a6e52c0993a3c99fabbf8163e3490c",
+      "bytes": 1591965,
+      "rowCount": 15474,
+      "encoding": "UTF-8",
+      "period": "2026-07"
+    },
+    {
+      "id": "5b68c8f3-59f8-402d-adb3-1105b0b248f4",
+      "resourceName": "1999_115年6月份派工資料",
+      "fileName": "refresh-staged/5b68c8f3-59f8-402d-adb3-1105b0b248f4-36a5e6fc41bc19d6edd85215c6050af2b5f6e0b4e9377b4517ff8ed60eadcc3c.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/5b68c8f3-59f8-402d-adb3-1105b0b248f4/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-07-08 09:19:08",
+      "sha256": "36a5e6fc41bc19d6edd85215c6050af2b5f6e0b4e9377b4517ff8ed60eadcc3c",
+      "bytes": 1492622,
+      "rowCount": 14560,
+      "encoding": "UTF-8",
+      "period": "2026-06"
+    },
+    {
+      "id": "9b2d0333-e8ee-4055-915b-d06ba67b0879",
+      "resourceName": "1999_115年5月份派工資料",
+      "fileName": "refresh-staged/9b2d0333-e8ee-4055-915b-d06ba67b0879-746be283ebfe2fa78adf3f3d4e166e01598b4d7331d191204b94cca2937ad9c9.csv",
+      "url": "https://data.taipei/api/dataset/b796f87a-0ed8-4e57-89f6-225a4941b1ed/resource/9b2d0333-e8ee-4055-915b-d06ba67b0879/download",
+      "downloadedAt": "2026-12-02T00:44:06.908Z",
+      "publishedAt": "2026-06-05 17:49:47",
+      "sha256": "746be283ebfe2fa78adf3f3d4e166e01598b4d7331d191204b94cca2937ad9c9",
+      "bytes": 1452498,
+      "rowCount": 14074,
+      "encoding": "UTF-8",
+      "period": "2026-05"
+    }
+  ]
+}
